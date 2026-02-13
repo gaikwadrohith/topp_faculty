@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Java Hierarchy of Greatness</title>
+
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+  <link href="style.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans:wght@300;400;600;700;800&display=swap"
+    rel="stylesheet">
+
+</head>
+
+<body>
+
+  <!-- Floating Symbols -->
+  <div class="floating-symbol left-symbol">{</div>
+  <div class="floating-symbol right-symbol">}</div>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top shadow-sm">
+    <div class="container">
+      <div class="d-flex align-items-center gap-2">
+        <i class="bi bi-terminal h5 mb-0"></i>
+        <a class="navbar-brand fw-bold" href="">
+          The Java Hierarchy <span class="text-primary-custom">of Greatness</span>
+        </a>
+      </div>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse " id="navMenu">
+        <ul class="navbar-nav ms-auto align-items-center d-flex gap-4 list-unstyled mb-0">
+          <li class=""><a class="navLink" href="#creator">The Creator</a></li>
+          <li class=""><a class="navLink" href="#legend">The Legend</a></li>
+          <li class=""><a class="navLink" href="#survivors">The Survivors</a></li>
+          <li class="ms-3">
+            <button class="btn btn-primary-custom"> <img src="/assets/photos/cannon.png" width="25px" alt=""> TOPP
+              FACULTY..!</button>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container main-container">
+
+    <!-- Creator Section -->
+    <section id="creator" class="text-center py-5">
+      <span class="display-1 fw-bold text-primary-custom mb-3">THE ORIGIN POINT</span>
+      <h1 class="display-4 fw-bold">
+        The One Who Ruled <span class="text-primary-custom fst-italic">The Code Emperor"</span>
+      </h1>
+
+      <div class="creator-img-wrapper mt-5">
+        <img src="/assets/photos/james_Bhaii.png" class="img-fluid creator-img">
+        <div class="quote-box fw-bolder">
+          “The Architect of Our Struggles… and Our Success.”
+        </div>
+      </div>
+    </section>
+
+    <!-- Legend Section -->
+    <section id="legend" class="legend-section py-5 rounded-4 mt-5">
+      <div class="row align-items-center">
+        <div class="col-md-6">
+          <span class="bg-primary-custom h1 text-danger">THE LEGEND</span>
+          <h2 class="fw-bold mb-3">
+            “The Only Person Who Could Make a Semicolon Feel Like a Threat. 💀” </h2>
+
+          <pre class="fw-bolder">
+              <code>
+class Legend {
+    String faculty;
+    Legend(String faculty) {
+        this.faculty = faculty;
+    }
+
+    void teach() {
+        System.out.println(faculty + " The Reason We "
+                        + "Fear Missing Semicolons.");
+    }
+}
+
+public class Dabba_Potato {
+    public static void main(String[] args) {
+
+        Legend jagannath_sir = new Legend("Jaggi Bhai");
+        jagannath_sir.teach();
+        System.out.println("Jagannath sir is the "
+                + "LEGENDARY FACULTY of our Java journey!");
+
+    }
+}
+              </code>
+            </pre>
+
+        </div>
+
+        <div class="col-md-6 text-center mt-4 mt-md-0">
+          <div class="legend-img-wrapper">
+            <img src="/assets/photos/jaggi_bhai.png" class="img-fluid legend-img">
+            <div class="legend-overlay">
+              <h5>The MVP FACULTY</h5>
+              <small>Legendary Status: Unlocked</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Survivors Section -->
+    <section id="survivors" class="text-center mt-5">
+      <h2 class="fw-bold">
+        The Compilation Errors...
+        <span class="text-primary-custom">I mean, the Students!</span>
+      </h2>
+      <p class="text-muted">We survived the syntax wars.</p>
+
+      <div class="row mt-4">
+        <div class="col-6 col-md-2 mb-4">
+          <div class="student-card">
+            <img src="/assets/photos/red-shirt.png" class="img-fluid">
+            <p class="fw-bold mt-2">Jr. Dabba dev</p>
+            <small>Status: Compiled</small>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-2 mb-4">
+          <div class="student-card">
+            <img src="/assets/photos/whiteShirt.png" class="img-fluid"> <!-- add photo here -->
+            <p class="fw-bold mt-2">Jr. Dabba dev </p>
+            <small>Status: Debugging</small>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-2 mb-4">
+          <div class="student-card">
+            <img src="/assets/photos/blueKurta.png" class="img-fluid"> <!-- add photo here -->
+            <p class="fw-bold mt-2">Jr. Dabba dev</p>
+            <small>Status: Deployed</small>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-2 mb-4">
+          <div class="student-card">
+            <img src="/assets/photos/blueShirt.png" class="img-fluid"> <!-- add photo here -->
+            <p class="fw-bold mt-2">Jr. Dabba dev</p>
+            <small>Status: Running</small>
+          </div>
+        </div>
+
+        <div class="col-6 col-md-2 mb-4">
+          <div class="student-card error">
+            <img src="/assets/photos/baban.jpeg" class="img-fluid">
+            <p class="fw-bold mb-0">Sr. Potato</p>
+            <small>Status: Error Line 1</small>
+            <span class="text-black">inventor of ABSTRACT variable</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+
+  <footer class="text-center py-4 bg-light">
+    <small>Made with &lt;3 and too many System.out.println() calls</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="script.js"></script>
+</body>
+
+</html>

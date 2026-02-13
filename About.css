@@ -1,0 +1,57 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+p{
+    margin-bottom: 0%;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+#fv{
+    width: 900px;
+    height: 400px;
+}
+
+#About_video {
+    width: 375px;
+    height: 375px;
+    object-fit: cover;
+}
+
+.notBtn{
+    width: 175px;
+}
+
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+p{
+    margin-bottom: 0%;
+}
+
+body {
+    font-family: 'DM Sans', sans-serif !important;
+}
+
+#fv{
+    width: 900px;
+    height: 400px;
+}
+
+#About_video {
+    width: 375px;
+    height: 375px;
+    object-fit: cover;
+}
+
+.notBtn{
+    width: 175px;
+}
